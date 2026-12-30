@@ -1,0 +1,10 @@
+{
+  "name": "AI Block",
+  "description": "",
+  "version": "1.0",
+  "manifest_version": 3,
+  "action": {
+    "default_popup": "",
+    "default_icon": ""
+  }
+}
